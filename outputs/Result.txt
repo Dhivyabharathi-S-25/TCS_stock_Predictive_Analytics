@@ -1,0 +1,28 @@
+========================================
+PREDICTIVE ANALYTICS USING HISTORICAL DATA
+========================================
+
+Dataset : Stock Price Data
+Model   : Linear Regression
+
+------------ MODEL PERFORMANCE ------------
+
+MAE      : 13.34
+RMSE     : 16.91
+R² Score : 0.9939
+
+------------ PREDICTION ------------
+
+Predicted Next Day Close Price : 3036.54
+
+------------ GENERATED OUTPUTS ------------
+
+1. Historical_Trend.png
+2. Actual_vs_Predicted.png
+3. Error_Distribution.png
+
+------------ STATUS ------------
+
+Project Completed Successfully
+
+========================================
